@@ -16,7 +16,7 @@
 O mínimo:
 
 - HTML e CSS estáticos, sem build e sem framework. `index.html` +
-  `assets/styles.css`. Nada de JavaScript nem de fonte ou script de terceiros.
+  `assets/styles-AAAAMMDD.css`. Nada de JavaScript nem de fonte ou script de terceiros.
 - **O que a página promete é o que o app faz.** Mudou uma funcionalidade
   citada, mude o texto junto.
 - **Os guias (`guia/lider.html`, `guia/integrante.html`) descrevem o app de
