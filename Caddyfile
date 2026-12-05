@@ -24,6 +24,9 @@
 	# A página muda a cada deploy; os arquivos de /assets mudam de nome
 	# quando mudam (ou quase nunca), então podem ficar em cache.
 	header /assets/* Cache-Control "public, max-age=604800"
+	# A fonte também serve às páginas que a API desenha (link público da
+	# escala, conexão de assistente): sem isto o navegador a recusa.
+	header /assets/fonts/* Access-Control-Allow-Origin "*"
 	# /guia/* também: o endereço limpo (/guia/lider) não termina em .html,
 	# e o guia muda junto com o app.
 	@html path / *.html /guia/*
